@@ -1,0 +1,12 @@
+# Dependencies
+node_modules/
+
+# Database
+trackflow.db
+
+# Environment variables
+.env
+
+# System Files
+.DS_Store
+Thumbs.db
